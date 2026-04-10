@@ -1,0 +1,2000 @@
+{"input": "start cmd app", "output": "OPEN_APP: cmd"}
+{"input": "text rahul", "output": "SEND_SMS: rahul "}
+{"input": "look up sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "write email to priya@gmail.com about resignation letter", "output": "SEND_EMAIL: priya@gmail.com | resignation letter"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "message Amanda Baker", "output": "SEND_SMS: Amanda Baker "}
+{"input": "message dad", "output": "SEND_SMS: dad "}
+{"input": "navigate to school", "output": "GET_DIRECTIONS: school"}
+{"input": "show contents of notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "navigate to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "exit word", "output": "CLOSE_APP: word"}
+{"input": "what's happening in world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "text Mark Adams", "output": "SEND_SMS: Mark Adams "}
+{"input": "remove file report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "set alarm for 07:00 labeled morning meeting", "output": "SET_ALARM: 07:00 | morning meeting"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "directions to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "start linkedin app", "output": "OPEN_APP: linkedin"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "create file abc.txt with content Personal thoughts and ideas", "output": "CREATE_FILE: abc.txt | Personal thoughts and ideas"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "exit excel", "output": "CLOSE_APP: excel"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "set alarm for 05:20", "output": "SET_ALARM: 05:20"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "write email to sourav@yahoo.com about work from home", "output": "SEND_EMAIL: sourav@yahoo.com | work from home"}
+{"input": "message ramesh", "output": "SEND_SMS: ramesh "}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "please open word", "output": "OPEN_APP: word"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "news on python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "set alarm for 18:45 labeled lunch break", "output": "SET_ALARM: 18:45 | lunch break"}
+{"input": "email priya@gmail.com about resignation letter", "output": "SEND_EMAIL: priya@gmail.com | resignation letter"}
+{"input": "news on python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "write email to sonusood@gmail.com about work from home", "output": "SEND_EMAIL: sonusood@gmail.com | work from home"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "new file notes.txt with content: Data export from database", "output": "CREATE_FILE: notes.txt | Data export from database"}
+{"input": "look up AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "directions to school", "output": "GET_DIRECTIONS: school"}
+{"input": "temperature in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "wake me at 08:30 labeled gym time", "output": "SET_ALARM: 08:30 | gym time"}
+{"input": "directions to school", "output": "GET_DIRECTIONS: school"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "google python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "open file data.csv", "output": "READ_FILE: data.csv"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "read report.docx", "output": "READ_FILE: report.docx"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "exit excel", "output": "CLOSE_APP: excel"}
+{"input": "translate into bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "write email to ananya@hotmail.com", "output": "SEND_EMAIL: ananya@hotmail.com"}
+{"input": "send sms to tiyasa roy", "output": "SEND_SMS: tiyasa roy "}
+{"input": "please open notepad", "output": "OPEN_APP: notepad"}
+{"input": "how's weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "start calculator app", "output": "OPEN_APP: calculator"}
+{"input": "search for world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "remove file notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "set alarm for 08:30 labeled workout", "output": "SET_ALARM: 08:30 | workout"}
+{"input": "open chrome", "output": "OPEN_APP: chrome"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "set alarm for 07:00 labeled study time", "output": "SET_ALARM: 07:00 | study time"}
+{"input": "erase abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "search for stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "write email to test@gmail.com", "output": "SEND_EMAIL: test@gmail.com"}
+{"input": "please open cmd", "output": "OPEN_APP: cmd"}
+{"input": "wake me at 07:00 labeled workout", "output": "SET_ALARM: 07:00 | workout"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "look up world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "new file report.docx with content: This is a test file.", "output": "CREATE_FILE: report.docx | This is a test file."}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "write email to priya@gmail.com", "output": "SEND_EMAIL: priya@gmail.com"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how's weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "new file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "exit chrome", "output": "CLOSE_APP: chrome"}
+{"input": "write email to user@yahoo.com", "output": "SEND_EMAIL: user@yahoo.com"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "show contents of notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "what's happening in sports news", "output": "GET_NEWS: sports news"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "find python tutorial online", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "send sms to sourav", "output": "SEND_SMS: sourav "}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "create file notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "terminate chrome", "output": "CLOSE_APP: chrome"}
+{"input": "send mail to priya@gmail.com about birthday party", "output": "SEND_EMAIL: priya@gmail.com | birthday party"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "translate into spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "google stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "news on python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "translate into bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "translate to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "remove file report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "can you open cmd", "output": "OPEN_APP: cmd"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "terminate linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "send mail to ananya@hotmail.com", "output": "SEND_EMAIL: ananya@hotmail.com"}
+{"input": "exit linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "open whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "open file abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "write email to user@yahoo.com", "output": "SEND_EMAIL: user@yahoo.com"}
+{"input": "stop cmd app", "output": "CLOSE_APP: cmd"}
+{"input": "erase report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "send sms to sneha", "output": "SEND_SMS: sneha "}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "latest news about stock market", "output": "GET_NEWS: stock market"}
+{"input": "set alarm for 07:00 labeled lunch break", "output": "SET_ALARM: 07:00 | lunch break"}
+{"input": "email sonusood@gmail.com about project update", "output": "SEND_EMAIL: sonusood@gmail.com | project update"}
+{"input": "make a file named notes.txt with content: Project requirements document", "output": "CREATE_FILE: notes.txt | Project requirements document"}
+{"input": "message rahul", "output": "SEND_SMS: rahul "}
+{"input": "stop chrome app", "output": "CLOSE_APP: chrome"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "exit word", "output": "CLOSE_APP: word"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "make a file named notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "start timer 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "read notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "translate into hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "stop word app", "output": "CLOSE_APP: word"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "make a file named report.docx containing TODO list for this week", "output": "CREATE_FILE: report.docx | TODO list for this week"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "navigate to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "translate to hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "message rounak", "output": "SEND_SMS: rounak "}
+{"input": "search for stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "navigate to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "create file notes.txt with content Important passwords", "output": "CREATE_FILE: notes.txt | Important passwords"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "start timer 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "find sports news online", "output": "SEARCH_INTERNET: sports news"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "make a file named abc.txt containing Data export from database", "output": "CREATE_FILE: abc.txt | Data export from database"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "read report.docx", "output": "READ_FILE: report.docx"}
+{"input": "start whatsapp app", "output": "OPEN_APP: whatsapp"}
+{"input": "launch chrome", "output": "OPEN_APP: chrome"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "wake me at 05:20 labeled gym time", "output": "SET_ALARM: 05:20 | gym time"}
+{"input": "can you open cmd", "output": "OPEN_APP: cmd"}
+{"input": "find sports news online", "output": "SEARCH_INTERNET: sports news"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "find world cup news online", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "send sms to neha", "output": "SEND_SMS: neha "}
+{"input": "convert text to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "can you open youtube", "output": "OPEN_APP: youtube"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how to go to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "text rounak", "output": "SEND_SMS: rounak "}
+{"input": "search for world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "create file notes.txt with content: Hello World program", "output": "CREATE_FILE: notes.txt | Hello World program"}
+{"input": "news on sports news", "output": "GET_NEWS: sports news"}
+{"input": "alarm at 05:20 labeled lunch break", "output": "SET_ALARM: 05:20 | lunch break"}
+{"input": "set alarm for 07:00", "output": "SET_ALARM: 07:00"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "create file abc.txt with content Personal thoughts and ideas", "output": "CREATE_FILE: abc.txt | Personal thoughts and ideas"}
+{"input": "what's happening in world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "translate into hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "weather in london", "output": "GET_WEATHER: london"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "remove file report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "send mail to sourav@yahoo.com about project update", "output": "SEND_EMAIL: sourav@yahoo.com | project update"}
+{"input": "open file data.csv", "output": "READ_FILE: data.csv"}
+{"input": "temperature in london", "output": "GET_WEATHER: london"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "email sonusood@gmail.com about resignation letter", "output": "SEND_EMAIL: sonusood@gmail.com | resignation letter"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "make a file named readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "start whatsapp app", "output": "OPEN_APP: whatsapp"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "stop excel app", "output": "CLOSE_APP: excel"}
+{"input": "erase notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "set alarm for 18:45 labeled study time", "output": "SET_ALARM: 18:45 | study time"}
+{"input": "close linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "set alarm for 22:00 with label study time", "output": "SET_ALARM: 22:00 | study time"}
+{"input": "google world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "search for world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "wake me at 18:45 labeled workout", "output": "SET_ALARM: 18:45 | workout"}
+{"input": "send sms to tiyasa roy", "output": "SEND_SMS: tiyasa roy "}
+{"input": "find stock market online", "output": "SEARCH_INTERNET: stock market"}
+{"input": "look up world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "terminate excel", "output": "CLOSE_APP: excel"}
+{"input": "can you open youtube", "output": "OPEN_APP: youtube"}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "text dad", "output": "SEND_SMS: dad "}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "set alarm for 05:20 labeled study time", "output": "SET_ALARM: 05:20 | study time"}
+{"input": "how's weather in london", "output": "GET_WEATHER: london"}
+{"input": "google AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "create file report.docx with content Personal thoughts and ideas", "output": "CREATE_FILE: report.docx | Personal thoughts and ideas"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "make a file named report.docx containing Personal thoughts and ideas", "output": "CREATE_FILE: report.docx | Personal thoughts and ideas"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "remove file readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "find sports news online", "output": "SEARCH_INTERNET: sports news"}
+{"input": "look up sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "email sonusood@gmail.com", "output": "SEND_EMAIL: sonusood@gmail.com"}
+{"input": "temperature in new york", "output": "GET_WEATHER: new york"}
+{"input": "send mail to ananya@hotmail.com", "output": "SEND_EMAIL: ananya@hotmail.com"}
+{"input": "wake me at 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "look up stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "news on python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "message mom", "output": "SEND_SMS: mom "}
+{"input": "email test@gmail.com", "output": "SEND_EMAIL: test@gmail.com"}
+{"input": "alarm at 05:20", "output": "SET_ALARM: 05:20"}
+{"input": "alarm at 22:00 labeled workout", "output": "SET_ALARM: 22:00 | workout"}
+{"input": "text mom", "output": "SEND_SMS: mom "}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "exit youtube", "output": "CLOSE_APP: youtube"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "launch whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "close linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "message mom", "output": "SEND_SMS: mom "}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "wake me at 22:00 labeled workout", "output": "SET_ALARM: 22:00 | workout"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "set timer for 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "read data.csv", "output": "READ_FILE: data.csv"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "news on sports news", "output": "GET_NEWS: sports news"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "open file data.csv", "output": "READ_FILE: data.csv"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "translate into spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "alarm at 22:00", "output": "SET_ALARM: 22:00"}
+{"input": "launch calculator", "output": "OPEN_APP: calculator"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "create file abc.txt with content Personal thoughts and ideas", "output": "CREATE_FILE: abc.txt | Personal thoughts and ideas"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "write email to ananya@hotmail.com about lunch invitation", "output": "SEND_EMAIL: ananya@hotmail.com | lunch invitation"}
+{"input": "remove file report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "email user@yahoo.com", "output": "SEND_EMAIL: user@yahoo.com"}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "what's happening in sports news", "output": "GET_NEWS: sports news"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "text Mark Adams", "output": "SEND_SMS: Mark Adams "}
+{"input": "please open word", "output": "OPEN_APP: word"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how to go to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "translate to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "what's happening in AI news", "output": "GET_NEWS: AI news"}
+{"input": "close calculator", "output": "CLOSE_APP: calculator"}
+{"input": "terminate whatsapp", "output": "CLOSE_APP: whatsapp"}
+{"input": "google world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "stop excel app", "output": "CLOSE_APP: excel"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "alarm at 08:30 labeled study time", "output": "SET_ALARM: 08:30 | study time"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "message tiyasa roy", "output": "SEND_SMS: tiyasa roy "}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "please open chrome", "output": "OPEN_APP: chrome"}
+{"input": "remove file report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "new file notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "message Mark Adams", "output": "SEND_SMS: Mark Adams "}
+{"input": "open file readme.md", "output": "READ_FILE: readme.md"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how to go to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "can you open cmd", "output": "OPEN_APP: cmd"}
+{"input": "please open chrome", "output": "OPEN_APP: chrome"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "open file data.csv", "output": "READ_FILE: data.csv"}
+{"input": "can you open youtube", "output": "OPEN_APP: youtube"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how to go to university", "output": "GET_DIRECTIONS: university"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how to go to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "convert text to hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "send mail to ananya@hotmail.com", "output": "SEND_EMAIL: ananya@hotmail.com"}
+{"input": "text rounak", "output": "SEND_SMS: rounak "}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "find sports news online", "output": "SEARCH_INTERNET: sports news"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "send sms to amit", "output": "SEND_SMS: amit "}
+{"input": "start timer 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "navigate to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "directions to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "stop chrome app", "output": "CLOSE_APP: chrome"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "how's weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "exit notepad", "output": "CLOSE_APP: notepad"}
+{"input": "weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "set alarm for 05:20 with label morning meeting", "output": "SET_ALARM: 05:20 | morning meeting"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "create file report.docx with content: TODO list for this week", "output": "CREATE_FILE: report.docx | TODO list for this week"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "translate to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "show contents of readme.md", "output": "READ_FILE: readme.md"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "alarm at 18:45 labeled gym time", "output": "SET_ALARM: 18:45 | gym time"}
+{"input": "set alarm for 22:00 labeled daily standup", "output": "SET_ALARM: 22:00 | daily standup"}
+{"input": "what's happening in python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "terminate cmd", "output": "CLOSE_APP: cmd"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "convert text to french", "output": "TRANSLATE_TEXT: french"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "can you open youtube", "output": "OPEN_APP: youtube"}
+{"input": "read readme.md", "output": "READ_FILE: readme.md"}
+{"input": "weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "email user@yahoo.com about work from home", "output": "SEND_EMAIL: user@yahoo.com | work from home"}
+{"input": "create file readme.md with content: Data export from database", "output": "CREATE_FILE: readme.md | Data export from database"}
+{"input": "terminate chrome", "output": "CLOSE_APP: chrome"}
+{"input": "text Mark Adams", "output": "SEND_SMS: Mark Adams "}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "convert text to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "translate to hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "message arjun", "output": "SEND_SMS: arjun "}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "close excel", "output": "CLOSE_APP: excel"}
+{"input": "set alarm for 05:20 labeled lunch break", "output": "SET_ALARM: 05:20 | lunch break"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "send sms to tiyasa roy", "output": "SEND_SMS: tiyasa roy "}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "message rounak", "output": "SEND_SMS: rounak "}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "send mail to test@gmail.com", "output": "SEND_EMAIL: test@gmail.com"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "google stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "send sms to tiyasa roy", "output": "SEND_SMS: tiyasa roy "}
+{"input": "what's happening in python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "erase data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "open file report.docx", "output": "READ_FILE: report.docx"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "open file notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "erase abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "make a file named abc.txt with content: TODO list for this week", "output": "CREATE_FILE: abc.txt | TODO list for this week"}
+{"input": "remove file readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "set alarm for 07:00 labeled wake up", "output": "SET_ALARM: 07:00 | wake up"}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "open chrome", "output": "OPEN_APP: chrome"}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "directions to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "message alice", "output": "SEND_SMS: alice "}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "search for python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "open chrome", "output": "OPEN_APP: chrome"}
+{"input": "weather in london", "output": "GET_WEATHER: london"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "alarm at 05:20 labeled gym time", "output": "SET_ALARM: 05:20 | gym time"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "open file report.docx", "output": "READ_FILE: report.docx"}
+{"input": "new file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "close youtube", "output": "CLOSE_APP: youtube"}
+{"input": "launch cmd", "output": "OPEN_APP: cmd"}
+{"input": "set alarm for 05:20", "output": "SET_ALARM: 05:20"}
+{"input": "search for AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "launch notepad", "output": "OPEN_APP: notepad"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how's weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "temperature in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "close linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "temperature in new york", "output": "GET_WEATHER: new york"}
+{"input": "translate into english", "output": "TRANSLATE_TEXT: english"}
+{"input": "start excel app", "output": "OPEN_APP: excel"}
+{"input": "what's happening in stock market", "output": "GET_NEWS: stock market"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "exit whatsapp", "output": "CLOSE_APP: whatsapp"}
+{"input": "temperature in new york", "output": "GET_WEATHER: new york"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "google world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "navigate to school", "output": "GET_DIRECTIONS: school"}
+{"input": "erase abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "message binay das", "output": "SEND_SMS: binay das "}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "translate into spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "close cmd", "output": "CLOSE_APP: cmd"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "write email to priya@gmail.com about meeting tomorrow", "output": "SEND_EMAIL: priya@gmail.com | meeting tomorrow"}
+{"input": "write email to priya@gmail.com about resignation letter", "output": "SEND_EMAIL: priya@gmail.com | resignation letter"}
+{"input": "navigate to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "look up stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "set timer for 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "please open youtube", "output": "OPEN_APP: youtube"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "how to go to university", "output": "GET_DIRECTIONS: university"}
+{"input": "directions to school", "output": "GET_DIRECTIONS: school"}
+{"input": "write email to test@gmail.com about lunch invitation", "output": "SEND_EMAIL: test@gmail.com | lunch invitation"}
+{"input": "set alarm for 08:30 labeled wake up", "output": "SET_ALARM: 08:30 | wake up"}
+{"input": "new file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "open file abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "google AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "erase report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "text mom", "output": "SEND_SMS: mom "}
+{"input": "find stock market online", "output": "SEARCH_INTERNET: stock market"}
+{"input": "show contents of report.docx", "output": "READ_FILE: report.docx"}
+{"input": "directions to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "send sms to john", "output": "SEND_SMS: john "}
+{"input": "find stock market online", "output": "SEARCH_INTERNET: stock market"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "make a file named readme.md containing This is a test file.", "output": "CREATE_FILE: readme.md | This is a test file."}
+{"input": "google AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "new file readme.md with content: Important passwords", "output": "CREATE_FILE: readme.md | Important passwords"}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "message dad", "output": "SEND_SMS: dad "}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "wake me at 05:20", "output": "SET_ALARM: 05:20"}
+{"input": "please open youtube", "output": "OPEN_APP: youtube"}
+{"input": "message alice", "output": "SEND_SMS: alice "}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "show contents of report.docx", "output": "READ_FILE: report.docx"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "find stock market online", "output": "SEARCH_INTERNET: stock market"}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "write email to sonusood@gmail.com", "output": "SEND_EMAIL: sonusood@gmail.com"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "please open youtube", "output": "OPEN_APP: youtube"}
+{"input": "create file data.csv with content: Project requirements document", "output": "CREATE_FILE: data.csv | Project requirements document"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "start cmd app", "output": "OPEN_APP: cmd"}
+{"input": "new file notes.txt with content: Meeting notes from today", "output": "CREATE_FILE: notes.txt | Meeting notes from today"}
+{"input": "what's happening in world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "new file abc.txt", "output": "CREATE_FILE: abc.txt"}
+{"input": "directions to university", "output": "GET_DIRECTIONS: university"}
+{"input": "news on sports news", "output": "GET_NEWS: sports news"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "show contents of report.docx", "output": "READ_FILE: report.docx"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "navigate to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "translate to hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "open file notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "remove file data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "start cmd app", "output": "OPEN_APP: cmd"}
+{"input": "stop calculator app", "output": "CLOSE_APP: calculator"}
+{"input": "create file abc.txt with content This is a test file.", "output": "CREATE_FILE: abc.txt | This is a test file."}
+{"input": "wake me at 22:00", "output": "SET_ALARM: 22:00"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "wake me at 05:20", "output": "SET_ALARM: 05:20"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "navigate to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "look up world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "write email to sonusood@gmail.com about lunch invitation", "output": "SEND_EMAIL: sonusood@gmail.com | lunch invitation"}
+{"input": "alarm at 22:00 labeled wake up", "output": "SET_ALARM: 22:00 | wake up"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "write email to sourav@yahoo.com about work from home", "output": "SEND_EMAIL: sourav@yahoo.com | work from home"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "weather in london", "output": "GET_WEATHER: london"}
+{"input": "what's happening in sports news", "output": "GET_NEWS: sports news"}
+{"input": "create file data.csv", "output": "CREATE_FILE: data.csv"}
+{"input": "set alarm for 07:00 labeled gym time", "output": "SET_ALARM: 07:00 | gym time"}
+{"input": "open file report.docx", "output": "READ_FILE: report.docx"}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "delete readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "how's weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "open file data.csv", "output": "READ_FILE: data.csv"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "launch cmd", "output": "OPEN_APP: cmd"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write email to user@yahoo.com about lunch invitation", "output": "SEND_EMAIL: user@yahoo.com | lunch invitation"}
+{"input": "find sports news online", "output": "SEARCH_INTERNET: sports news"}
+{"input": "latest news about sports news", "output": "GET_NEWS: sports news"}
+{"input": "delete abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "make a file named report.docx", "output": "CREATE_FILE: report.docx"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "read data.csv", "output": "READ_FILE: data.csv"}
+{"input": "send mail to test@gmail.com about project update", "output": "SEND_EMAIL: test@gmail.com | project update"}
+{"input": "remove file readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "close chrome", "output": "CLOSE_APP: chrome"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "alarm at 18:45 labeled study time", "output": "SET_ALARM: 18:45 | study time"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "message Mark Adams", "output": "SEND_SMS: Mark Adams "}
+{"input": "open file abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "what's happening in stock market", "output": "GET_NEWS: stock market"}
+{"input": "terminate chrome", "output": "CLOSE_APP: chrome"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "alarm at 05:20 labeled morning meeting", "output": "SET_ALARM: 05:20 | morning meeting"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "message alice", "output": "SEND_SMS: alice "}
+{"input": "read abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "stop youtube app", "output": "CLOSE_APP: youtube"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "delete abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "search for AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "stop whatsapp app", "output": "CLOSE_APP: whatsapp"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "message amit", "output": "SEND_SMS: amit "}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "google AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "set alarm for 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "read notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "write email to sonusood@gmail.com about feedback request", "output": "SEND_EMAIL: sonusood@gmail.com | feedback request"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "write email to sourav@yahoo.com", "output": "SEND_EMAIL: sourav@yahoo.com"}
+{"input": "convert text to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "stop excel app", "output": "CLOSE_APP: excel"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "convert text to french", "output": "TRANSLATE_TEXT: french"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "launch cmd", "output": "OPEN_APP: cmd"}
+{"input": "write email to sonusood@gmail.com about lunch invitation", "output": "SEND_EMAIL: sonusood@gmail.com | lunch invitation"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "translate to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "send mail to priya@gmail.com", "output": "SEND_EMAIL: priya@gmail.com"}
+{"input": "navigate to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "open file data.csv", "output": "READ_FILE: data.csv"}
+{"input": "read abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "set alarm for 08:30 with label medication", "output": "SET_ALARM: 08:30 | medication"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "stop chrome app", "output": "CLOSE_APP: chrome"}
+{"input": "write email to test@gmail.com about work from home", "output": "SEND_EMAIL: test@gmail.com | work from home"}
+{"input": "terminate word", "output": "CLOSE_APP: word"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "read notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "message mom", "output": "SEND_SMS: mom "}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "send sms to ramesh", "output": "SEND_SMS: ramesh "}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "what's happening in AI news", "output": "GET_NEWS: AI news"}
+{"input": "directions to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "latest news about stock market", "output": "GET_NEWS: stock market"}
+{"input": "stop youtube app", "output": "CLOSE_APP: youtube"}
+{"input": "terminate excel", "output": "CLOSE_APP: excel"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how to go to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "write email to test@gmail.com about work from home", "output": "SEND_EMAIL: test@gmail.com | work from home"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "new file report.docx with content: This is a test file.", "output": "CREATE_FILE: report.docx | This is a test file."}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "how to go to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "message dad", "output": "SEND_SMS: dad "}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "google sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "news on sports news", "output": "GET_NEWS: sports news"}
+{"input": "launch notepad", "output": "OPEN_APP: notepad"}
+{"input": "close word", "output": "CLOSE_APP: word"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "directions to school", "output": "GET_DIRECTIONS: school"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "wake me at 08:30 labeled daily standup", "output": "SET_ALARM: 08:30 | daily standup"}
+{"input": "text sneha", "output": "SEND_SMS: sneha "}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "how to go to university", "output": "GET_DIRECTIONS: university"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "temperature in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "create file abc.txt", "output": "CREATE_FILE: abc.txt"}
+{"input": "can you open calculator", "output": "OPEN_APP: calculator"}
+{"input": "navigate to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "stop linkedin app", "output": "CLOSE_APP: linkedin"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "convert text to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "look up AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "write email to priya@gmail.com about work from home", "output": "SEND_EMAIL: priya@gmail.com | work from home"}
+{"input": "message rahul", "output": "SEND_SMS: rahul "}
+{"input": "look up AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "temperature in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "please open whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "write email to test@gmail.com about resignation letter", "output": "SEND_EMAIL: test@gmail.com | resignation letter"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "set alarm for 22:00 with label wake up", "output": "SET_ALARM: 22:00 | wake up"}
+{"input": "what's happening in AI news", "output": "GET_NEWS: AI news"}
+{"input": "please open cmd", "output": "OPEN_APP: cmd"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "delete readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "find sports news online", "output": "SEARCH_INTERNET: sports news"}
+{"input": "find python tutorial online", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "remove file notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "write email to ananya@hotmail.com about feedback request", "output": "SEND_EMAIL: ananya@hotmail.com | feedback request"}
+{"input": "start whatsapp app", "output": "OPEN_APP: whatsapp"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "email test@gmail.com about birthday party", "output": "SEND_EMAIL: test@gmail.com | birthday party"}
+{"input": "latest news about sports news", "output": "GET_NEWS: sports news"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "alarm at 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "latest news about sports news", "output": "GET_NEWS: sports news"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "temperature in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "translate to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "please open linkedin", "output": "OPEN_APP: linkedin"}
+{"input": "email priya@gmail.com about feedback request", "output": "SEND_EMAIL: priya@gmail.com | feedback request"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "make a file named readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "create file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "how to go to university", "output": "GET_DIRECTIONS: university"}
+{"input": "write email to user@yahoo.com about work from home", "output": "SEND_EMAIL: user@yahoo.com | work from home"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "write email to sourav@yahoo.com about feedback request", "output": "SEND_EMAIL: sourav@yahoo.com | feedback request"}
+{"input": "what's happening in python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "alarm at 22:00", "output": "SET_ALARM: 22:00"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "stop excel app", "output": "CLOSE_APP: excel"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "wake me at 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "set alarm for 18:45 labeled daily standup", "output": "SET_ALARM: 18:45 | daily standup"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "google stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "what's happening in stock market", "output": "GET_NEWS: stock market"}
+{"input": "translate into hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "write email to sonusood@gmail.com", "output": "SEND_EMAIL: sonusood@gmail.com"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "remove file data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "exit linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "read readme.md", "output": "READ_FILE: readme.md"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "launch excel", "output": "OPEN_APP: excel"}
+{"input": "how's weather in london", "output": "GET_WEATHER: london"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "set alarm for 07:00", "output": "SET_ALARM: 07:00"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "new file data.csv with content: Important passwords", "output": "CREATE_FILE: data.csv | Important passwords"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "how to go to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "message Amanda Baker", "output": "SEND_SMS: Amanda Baker "}
+{"input": "launch linkedin", "output": "OPEN_APP: linkedin"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "search for stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "please open chrome", "output": "OPEN_APP: chrome"}
+{"input": "create file abc.txt", "output": "CREATE_FILE: abc.txt"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "launch whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "navigate to school", "output": "GET_DIRECTIONS: school"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "new file readme.md with content: This is a test file.", "output": "CREATE_FILE: readme.md | This is a test file."}
+{"input": "email user@yahoo.com about lunch invitation", "output": "SEND_EMAIL: user@yahoo.com | lunch invitation"}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "send mail to sonusood@gmail.com about lunch invitation", "output": "SEND_EMAIL: sonusood@gmail.com | lunch invitation"}
+{"input": "look up AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "read report.docx", "output": "READ_FILE: report.docx"}
+{"input": "open calculator", "output": "OPEN_APP: calculator"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "news on sports news", "output": "GET_NEWS: sports news"}
+{"input": "create file abc.txt with content: Project requirements document", "output": "CREATE_FILE: abc.txt | Project requirements document"}
+{"input": "can you open linkedin", "output": "OPEN_APP: linkedin"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "translate to hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "set alarm for 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "create file data.csv", "output": "CREATE_FILE: data.csv"}
+{"input": "read readme.md", "output": "READ_FILE: readme.md"}
+{"input": "erase abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "find world cup news online", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "send sms to tiyasa roy", "output": "SEND_SMS: tiyasa roy "}
+{"input": "erase notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "set alarm for 08:30 with label morning meeting", "output": "SET_ALARM: 08:30 | morning meeting"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "temperature in new york", "output": "GET_WEATHER: new york"}
+{"input": "read notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "latest news about stock market", "output": "GET_NEWS: stock market"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "find world cup news online", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "google AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "directions to university", "output": "GET_DIRECTIONS: university"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "write email to sourav@yahoo.com about work from home", "output": "SEND_EMAIL: sourav@yahoo.com | work from home"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how's weather in london", "output": "GET_WEATHER: london"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "google stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "latest news about world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "google python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "write email to priya@gmail.com about birthday party", "output": "SEND_EMAIL: priya@gmail.com | birthday party"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "terminate excel", "output": "CLOSE_APP: excel"}
+{"input": "close excel", "output": "CLOSE_APP: excel"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "read data.csv", "output": "READ_FILE: data.csv"}
+{"input": "terminate linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "please open excel", "output": "OPEN_APP: excel"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "close linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "what's happening in AI news", "output": "GET_NEWS: AI news"}
+{"input": "how's weather in london", "output": "GET_WEATHER: london"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "terminate youtube", "output": "CLOSE_APP: youtube"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "navigate to school", "output": "GET_DIRECTIONS: school"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "write email to user@yahoo.com about lunch invitation", "output": "SEND_EMAIL: user@yahoo.com | lunch invitation"}
+{"input": "open file report.docx", "output": "READ_FILE: report.docx"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "set alarm for 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "start linkedin app", "output": "OPEN_APP: linkedin"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "stop notepad app", "output": "CLOSE_APP: notepad"}
+{"input": "directions to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "temperature in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "latest news about world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "find stock market online", "output": "SEARCH_INTERNET: stock market"}
+{"input": "new file notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "wake me at 22:00", "output": "SET_ALARM: 22:00"}
+{"input": "message dad", "output": "SEND_SMS: dad "}
+{"input": "read readme.md", "output": "READ_FILE: readme.md"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "send mail to priya@gmail.com", "output": "SEND_EMAIL: priya@gmail.com"}
+{"input": "text arjun", "output": "SEND_SMS: arjun "}
+{"input": "navigate to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "wake me at 18:45", "output": "SET_ALARM: 18:45"}
+{"input": "translate to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "translate into english", "output": "TRANSLATE_TEXT: english"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "email ananya@hotmail.com about resignation letter", "output": "SEND_EMAIL: ananya@hotmail.com | resignation letter"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "open chrome", "output": "OPEN_APP: chrome"}
+{"input": "launch notepad", "output": "OPEN_APP: notepad"}
+{"input": "set alarm for 22:00 labeled medication", "output": "SET_ALARM: 22:00 | medication"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "text Amanda Baker", "output": "SEND_SMS: Amanda Baker "}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "show contents of report.docx", "output": "READ_FILE: report.docx"}
+{"input": "navigate to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "email sonusood@gmail.com", "output": "SEND_EMAIL: sonusood@gmail.com"}
+{"input": "stop linkedin app", "output": "CLOSE_APP: linkedin"}
+{"input": "exit whatsapp", "output": "CLOSE_APP: whatsapp"}
+{"input": "create file report.docx", "output": "CREATE_FILE: report.docx"}
+{"input": "find python tutorial online", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "send sms to rounak", "output": "SEND_SMS: rounak "}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "close excel", "output": "CLOSE_APP: excel"}
+{"input": "send mail to sourav@yahoo.com about work from home", "output": "SEND_EMAIL: sourav@yahoo.com | work from home"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "message rounak", "output": "SEND_SMS: rounak "}
+{"input": "erase data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "convert text to french", "output": "TRANSLATE_TEXT: french"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "translate into hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "navigate to school", "output": "GET_DIRECTIONS: school"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "create file abc.txt with content This is a test file.", "output": "CREATE_FILE: abc.txt | This is a test file."}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "send sms to arjun", "output": "SEND_SMS: arjun "}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "write email to user@yahoo.com about project update", "output": "SEND_EMAIL: user@yahoo.com | project update"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "send mail to sonusood@gmail.com about meeting tomorrow", "output": "SEND_EMAIL: sonusood@gmail.com | meeting tomorrow"}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "open file readme.md", "output": "READ_FILE: readme.md"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "write email to priya@gmail.com about project update", "output": "SEND_EMAIL: priya@gmail.com | project update"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "make a file named abc.txt with content: TODO list for this week", "output": "CREATE_FILE: abc.txt | TODO list for this week"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "directions to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "message priya", "output": "SEND_SMS: priya "}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "new file data.csv with content: Meeting notes from today", "output": "CREATE_FILE: data.csv | Meeting notes from today"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "remove file readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "start youtube app", "output": "OPEN_APP: youtube"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "directions to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "terminate youtube", "output": "CLOSE_APP: youtube"}
+{"input": "create file report.docx with content: Hello World program", "output": "CREATE_FILE: report.docx | Hello World program"}
+{"input": "email ananya@hotmail.com", "output": "SEND_EMAIL: ananya@hotmail.com"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "start youtube app", "output": "OPEN_APP: youtube"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "latest news about world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "create file data.csv with content Project requirements document", "output": "CREATE_FILE: data.csv | Project requirements document"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "look up world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "delete readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "text john", "output": "SEND_SMS: john "}
+{"input": "stop chrome app", "output": "CLOSE_APP: chrome"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "find sports news online", "output": "SEARCH_INTERNET: sports news"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "email test@gmail.com about apply for leave", "output": "SEND_EMAIL: test@gmail.com | apply for leave"}
+{"input": "please open calculator", "output": "OPEN_APP: calculator"}
+{"input": "make a file named report.docx", "output": "CREATE_FILE: report.docx"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "make a file named notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "terminate calculator", "output": "CLOSE_APP: calculator"}
+{"input": "set alarm for 07:00 labeled workout", "output": "SET_ALARM: 07:00 | workout"}
+{"input": "email sonusood@gmail.com about lunch invitation", "output": "SEND_EMAIL: sonusood@gmail.com | lunch invitation"}
+{"input": "directions to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "write email to sourav@yahoo.com about work from home", "output": "SEND_EMAIL: sourav@yahoo.com | work from home"}
+{"input": "translate to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "search for stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "what's happening in AI news", "output": "GET_NEWS: AI news"}
+{"input": "look up python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "how to go to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "exit notepad", "output": "CLOSE_APP: notepad"}
+{"input": "google stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "how's weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "look up python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "launch chrome", "output": "OPEN_APP: chrome"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "send mail to sourav@yahoo.com about apply for leave", "output": "SEND_EMAIL: sourav@yahoo.com | apply for leave"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "find stock market online", "output": "SEARCH_INTERNET: stock market"}
+{"input": "terminate word", "output": "CLOSE_APP: word"}
+{"input": "exit cmd", "output": "CLOSE_APP: cmd"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "translate into english", "output": "TRANSLATE_TEXT: english"}
+{"input": "erase report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "look up stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "please open calculator", "output": "OPEN_APP: calculator"}
+{"input": "send sms to alice", "output": "SEND_SMS: alice "}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "make a file named report.docx", "output": "CREATE_FILE: report.docx"}
+{"input": "set timer for 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "exit whatsapp", "output": "CLOSE_APP: whatsapp"}
+{"input": "write email to sourav@yahoo.com about work from home", "output": "SEND_EMAIL: sourav@yahoo.com | work from home"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "message alice", "output": "SEND_SMS: alice "}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "launch youtube", "output": "OPEN_APP: youtube"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "message alice", "output": "SEND_SMS: alice "}
+{"input": "remove file report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "set alarm for 05:20", "output": "SET_ALARM: 05:20"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "message binay das", "output": "SEND_SMS: binay das "}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "terminate excel", "output": "CLOSE_APP: excel"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "write email to ananya@hotmail.com", "output": "SEND_EMAIL: ananya@hotmail.com"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "text tiyasa roy", "output": "SEND_SMS: tiyasa roy "}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "set timer for 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "remove file readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "find world cup news online", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "read readme.md", "output": "READ_FILE: readme.md"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "new file report.docx", "output": "CREATE_FILE: report.docx"}
+{"input": "stop chrome app", "output": "CLOSE_APP: chrome"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "create file abc.txt with content: Project requirements document", "output": "CREATE_FILE: abc.txt | Project requirements document"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "send sms to mom", "output": "SEND_SMS: mom "}
+{"input": "start whatsapp app", "output": "OPEN_APP: whatsapp"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "read notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "please open calculator", "output": "OPEN_APP: calculator"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "stop linkedin app", "output": "CLOSE_APP: linkedin"}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "news on world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "email sonusood@gmail.com about lunch invitation", "output": "SEND_EMAIL: sonusood@gmail.com | lunch invitation"}
+{"input": "what's happening in stock market", "output": "GET_NEWS: stock market"}
+{"input": "convert text to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "what's happening in world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "latest news about sports news", "output": "GET_NEWS: sports news"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "close calculator", "output": "CLOSE_APP: calculator"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "terminate word", "output": "CLOSE_APP: word"}
+{"input": "google sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "new file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "please open whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "open chrome", "output": "OPEN_APP: chrome"}
+{"input": "start chrome app", "output": "OPEN_APP: chrome"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "news on world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "set alarm for 07:00 with label study time", "output": "SET_ALARM: 07:00 | study time"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "translate into bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "find python tutorial online", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "news on stock market", "output": "GET_NEWS: stock market"}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "erase abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "please open chrome", "output": "OPEN_APP: chrome"}
+{"input": "weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "text Amanda Baker", "output": "SEND_SMS: Amanda Baker "}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "delete abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "wake me at 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "message john", "output": "SEND_SMS: john "}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "translate to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "email test@gmail.com", "output": "SEND_EMAIL: test@gmail.com"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "launch notepad", "output": "OPEN_APP: notepad"}
+{"input": "send sms to Amanda Baker", "output": "SEND_SMS: Amanda Baker "}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "exit chrome", "output": "CLOSE_APP: chrome"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "write email to ananya@hotmail.com about meeting tomorrow", "output": "SEND_EMAIL: ananya@hotmail.com | meeting tomorrow"}
+{"input": "set alarm for 05:20 with label study time", "output": "SET_ALARM: 05:20 | study time"}
+{"input": "alarm at 07:00", "output": "SET_ALARM: 07:00"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "stop whatsapp app", "output": "CLOSE_APP: whatsapp"}
+{"input": "remove file report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "launch notepad", "output": "OPEN_APP: notepad"}
+{"input": "set alarm for 22:00 labeled study time", "output": "SET_ALARM: 22:00 | study time"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "send mail to sonusood@gmail.com", "output": "SEND_EMAIL: sonusood@gmail.com"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "latest news about stock market", "output": "GET_NEWS: stock market"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "stop notepad app", "output": "CLOSE_APP: notepad"}
+{"input": "google python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "latest news about stock market", "output": "GET_NEWS: stock market"}
+{"input": "new file readme.md with content: This is a test file.", "output": "CREATE_FILE: readme.md | This is a test file."}
+{"input": "translate into english", "output": "TRANSLATE_TEXT: english"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "email ananya@hotmail.com", "output": "SEND_EMAIL: ananya@hotmail.com"}
+{"input": "please open linkedin", "output": "OPEN_APP: linkedin"}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "exit excel", "output": "CLOSE_APP: excel"}
+{"input": "show contents of readme.md", "output": "READ_FILE: readme.md"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "exit excel", "output": "CLOSE_APP: excel"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "launch notepad", "output": "OPEN_APP: notepad"}
+{"input": "set alarm for 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "create file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "create file notes.txt with content TODO list for this week", "output": "CREATE_FILE: notes.txt | TODO list for this week"}
+{"input": "find world cup news online", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "google sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "erase abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "create file readme.md with content: This is a test file.", "output": "CREATE_FILE: readme.md | This is a test file."}
+{"input": "set alarm for 22:00 with label study time", "output": "SET_ALARM: 22:00 | study time"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "navigate to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "read report.docx", "output": "READ_FILE: report.docx"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "wake me at 22:00 labeled lunch break", "output": "SET_ALARM: 22:00 | lunch break"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "read abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "how's weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "terminate word", "output": "CLOSE_APP: word"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "exit chrome", "output": "CLOSE_APP: chrome"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "translate to french", "output": "TRANSLATE_TEXT: french"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "temperature in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "make a file named readme.md containing This is a test file.", "output": "CREATE_FILE: readme.md | This is a test file."}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "google python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "terminate word", "output": "CLOSE_APP: word"}
+{"input": "latest news about sports news", "output": "GET_NEWS: sports news"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "what's happening in stock market", "output": "GET_NEWS: stock market"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "send sms to dad", "output": "SEND_SMS: dad "}
+{"input": "start cmd app", "output": "OPEN_APP: cmd"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "navigate to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "set alarm for 05:20 labeled medication", "output": "SET_ALARM: 05:20 | medication"}
+{"input": "create file data.csv with content: TODO list for this week", "output": "CREATE_FILE: data.csv | TODO list for this week"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "news on world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "how's weather in london", "output": "GET_WEATHER: london"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "delete abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "make a file named report.docx with content: Important passwords", "output": "CREATE_FILE: report.docx | Important passwords"}
+{"input": "read report.docx", "output": "READ_FILE: report.docx"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "stop chrome app", "output": "CLOSE_APP: chrome"}
+{"input": "how to go to university", "output": "GET_DIRECTIONS: university"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "temperature in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "stop notepad app", "output": "CLOSE_APP: notepad"}
+{"input": "text neha", "output": "SEND_SMS: neha "}
+{"input": "search for python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "alarm at 22:00 labeled lunch break", "output": "SET_ALARM: 22:00 | lunch break"}
+{"input": "directions to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "news on world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "make a file named notes.txt with content: Important passwords", "output": "CREATE_FILE: notes.txt | Important passwords"}
+{"input": "directions to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "create file report.docx", "output": "CREATE_FILE: report.docx"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "open file readme.md", "output": "READ_FILE: readme.md"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "send sms to sneha", "output": "SEND_SMS: sneha "}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "launch word", "output": "OPEN_APP: word"}
+{"input": "translate to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "start timer 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write email to sonusood@gmail.com about work from home", "output": "SEND_EMAIL: sonusood@gmail.com | work from home"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "wake me at 07:00", "output": "SET_ALARM: 07:00"}
+{"input": "make a file named notes.txt with content: TODO list for this week", "output": "CREATE_FILE: notes.txt | TODO list for this week"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "google AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "alarm at 22:00 labeled gym time", "output": "SET_ALARM: 22:00 | gym time"}
+{"input": "close calculator", "output": "CLOSE_APP: calculator"}
+{"input": "email priya@gmail.com", "output": "SEND_EMAIL: priya@gmail.com"}
+{"input": "translate to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "remove file notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "translate into spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "search for AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "exit excel", "output": "CLOSE_APP: excel"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "google world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "start word app", "output": "OPEN_APP: word"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "translate to french", "output": "TRANSLATE_TEXT: french"}
+{"input": "directions to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "read data.csv", "output": "READ_FILE: data.csv"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "what's happening in AI news", "output": "GET_NEWS: AI news"}
+{"input": "text mom", "output": "SEND_SMS: mom "}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "stop calculator app", "output": "CLOSE_APP: calculator"}
+{"input": "start chrome app", "output": "OPEN_APP: chrome"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "write email to sonusood@gmail.com", "output": "SEND_EMAIL: sonusood@gmail.com"}
+{"input": "search for AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "delete abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "write email to test@gmail.com about project update", "output": "SEND_EMAIL: test@gmail.com | project update"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "new file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "find python tutorial online", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "google python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "erase abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "find world cup news online", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "message binay das", "output": "SEND_SMS: binay das "}
+{"input": "navigate to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "open file readme.md", "output": "READ_FILE: readme.md"}
+{"input": "open calculator", "output": "OPEN_APP: calculator"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "send mail to sonusood@gmail.com", "output": "SEND_EMAIL: sonusood@gmail.com"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "new file abc.txt with content: Important passwords", "output": "CREATE_FILE: abc.txt | Important passwords"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "set alarm for 18:45 labeled study time", "output": "SET_ALARM: 18:45 | study time"}
+{"input": "make a file named abc.txt containing Project requirements document", "output": "CREATE_FILE: abc.txt | Project requirements document"}
+{"input": "set timer for 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "search for stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "open excel", "output": "OPEN_APP: excel"}
+{"input": "create file notes.txt with content TODO list for this week", "output": "CREATE_FILE: notes.txt | TODO list for this week"}
+{"input": "search for python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "send sms to dad", "output": "SEND_SMS: dad "}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "can you open cmd", "output": "OPEN_APP: cmd"}
+{"input": "read notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "remove file readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "erase report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "find stock market online", "output": "SEARCH_INTERNET: stock market"}
+{"input": "close word", "output": "CLOSE_APP: word"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "terminate youtube", "output": "CLOSE_APP: youtube"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "what's happening in sports news", "output": "GET_NEWS: sports news"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "write email to test@gmail.com about project update", "output": "SEND_EMAIL: test@gmail.com | project update"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "create file data.csv with content: Personal thoughts and ideas", "output": "CREATE_FILE: data.csv | Personal thoughts and ideas"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "open file data.csv", "output": "READ_FILE: data.csv"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "remove file notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "convert text to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "news on AI news", "output": "GET_NEWS: AI news"}
+{"input": "can you open word", "output": "OPEN_APP: word"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "create file report.docx with content Hello World program", "output": "CREATE_FILE: report.docx | Hello World program"}
+{"input": "search for sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "email ananya@hotmail.com about work from home", "output": "SEND_EMAIL: ananya@hotmail.com | work from home"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "create file report.docx with content TODO list for this week", "output": "CREATE_FILE: report.docx | TODO list for this week"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "message mom", "output": "SEND_SMS: mom "}
+{"input": "message rounak", "output": "SEND_SMS: rounak "}
+{"input": "temperature in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "translate into hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "show contents of readme.md", "output": "READ_FILE: readme.md"}
+{"input": "alarm at 05:20", "output": "SET_ALARM: 05:20"}
+{"input": "start youtube app", "output": "OPEN_APP: youtube"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "email sourav@yahoo.com about birthday party", "output": "SEND_EMAIL: sourav@yahoo.com | birthday party"}
+{"input": "send sms to john", "output": "SEND_SMS: john "}
+{"input": "send mail to ananya@hotmail.com about meeting tomorrow", "output": "SEND_EMAIL: ananya@hotmail.com | meeting tomorrow"}
+{"input": "search for world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "wake me at 22:00", "output": "SET_ALARM: 22:00"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "exit linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "create file notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "latest news about stock market", "output": "GET_NEWS: stock market"}
+{"input": "what's happening in sports news", "output": "GET_NEWS: sports news"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "countdown 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "create file data.csv", "output": "CREATE_FILE: data.csv"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "alarm at 08:30 labeled gym time", "output": "SET_ALARM: 08:30 | gym time"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "send mail to user@yahoo.com about birthday party", "output": "SEND_EMAIL: user@yahoo.com | birthday party"}
+{"input": "set alarm for 22:00", "output": "SET_ALARM: 22:00"}
+{"input": "how's weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "new file data.csv with content: TODO list for this week", "output": "CREATE_FILE: data.csv | TODO list for this week"}
+{"input": "wake me at 18:45 labeled gym time", "output": "SET_ALARM: 18:45 | gym time"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "directions to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "directions to university", "output": "GET_DIRECTIONS: university"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "show contents of notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "close cmd", "output": "CLOSE_APP: cmd"}
+{"input": "message arjun", "output": "SEND_SMS: arjun "}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "remove file data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "make a file named readme.md with content: Project requirements document", "output": "CREATE_FILE: readme.md | Project requirements document"}
+{"input": "stop notepad app", "output": "CLOSE_APP: notepad"}
+{"input": "start youtube app", "output": "OPEN_APP: youtube"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "search for world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "open file report.docx", "output": "READ_FILE: report.docx"}
+{"input": "translate into english", "output": "TRANSLATE_TEXT: english"}
+{"input": "terminate youtube", "output": "CLOSE_APP: youtube"}
+{"input": "please open linkedin", "output": "OPEN_APP: linkedin"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "temperature in new york", "output": "GET_WEATHER: new york"}
+{"input": "temperature in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "please open chrome", "output": "OPEN_APP: chrome"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "weather in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "find world cup news online", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "write email to ananya@hotmail.com about meeting tomorrow", "output": "SEND_EMAIL: ananya@hotmail.com | meeting tomorrow"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "give summary of Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "news on sports news", "output": "GET_NEWS: sports news"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "email sonusood@gmail.com about lunch invitation", "output": "SEND_EMAIL: sonusood@gmail.com | lunch invitation"}
+{"input": "translate into french", "output": "TRANSLATE_TEXT: french"}
+{"input": "send sms to ramesh", "output": "SEND_SMS: ramesh "}
+{"input": "temperature in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "stop linkedin app", "output": "CLOSE_APP: linkedin"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "please open youtube", "output": "OPEN_APP: youtube"}
+{"input": "translate to hindi", "output": "TRANSLATE_TEXT: hindi"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "set alarm for 08:30 with label gym time", "output": "SET_ALARM: 08:30 | gym time"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "how to go to university", "output": "GET_DIRECTIONS: university"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "set timer for 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "erase notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "remove file abc.txt", "output": "DELETE_FILE: abc.txt"}
+{"input": "send sms to mom", "output": "SEND_SMS: mom "}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "open whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "wake me at 18:45 labeled gym time", "output": "SET_ALARM: 18:45 | gym time"}
+{"input": "can you open notepad", "output": "OPEN_APP: notepad"}
+{"input": "show contents of abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "weather in london", "output": "GET_WEATHER: london"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "text ramesh", "output": "SEND_SMS: ramesh "}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "text Mark Adams", "output": "SEND_SMS: Mark Adams "}
+{"input": "new file data.csv", "output": "CREATE_FILE: data.csv"}
+{"input": "new file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "how to go to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "directions to university", "output": "GET_DIRECTIONS: university"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "new file data.csv", "output": "CREATE_FILE: data.csv"}
+{"input": "write email to priya@gmail.com about feedback request", "output": "SEND_EMAIL: priya@gmail.com | feedback request"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "open calculator", "output": "OPEN_APP: calculator"}
+{"input": "send sms to neha", "output": "SEND_SMS: neha "}
+{"input": "open youtube", "output": "OPEN_APP: youtube"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how's weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "erase data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how's weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "exit excel", "output": "CLOSE_APP: excel"}
+{"input": "translate into bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "launch youtube", "output": "OPEN_APP: youtube"}
+{"input": "start chrome app", "output": "OPEN_APP: chrome"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "wake me at 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "google python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "message amit", "output": "SEND_SMS: amit "}
+{"input": "start cmd app", "output": "OPEN_APP: cmd"}
+{"input": "open file notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "can you open linkedin", "output": "OPEN_APP: linkedin"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "news on world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "new file readme.md", "output": "CREATE_FILE: readme.md"}
+{"input": "start timer 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "terminate chrome", "output": "CLOSE_APP: chrome"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "directions to school", "output": "GET_DIRECTIONS: school"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "translate into bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "translate to french", "output": "TRANSLATE_TEXT: french"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "delete report.docx", "output": "DELETE_FILE: report.docx"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "write email to sonusood@gmail.com about meeting tomorrow", "output": "SEND_EMAIL: sonusood@gmail.com | meeting tomorrow"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "set timer for 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "what's happening in world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "read notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "close youtube", "output": "CLOSE_APP: youtube"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "navigate to university", "output": "GET_DIRECTIONS: university"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "translate into bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "exit chrome", "output": "CLOSE_APP: chrome"}
+{"input": "google sports news", "output": "SEARCH_INTERNET: sports news"}
+{"input": "start whatsapp app", "output": "OPEN_APP: whatsapp"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "temperature in kolkata", "output": "GET_WEATHER: kolkata"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "countdown 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "stop calculator app", "output": "CLOSE_APP: calculator"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "message sourav", "output": "SEND_SMS: sourav "}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "message ananya", "output": "SEND_SMS: ananya "}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "summarize this This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "start timer 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "set alarm for 08:30 labeled medication", "output": "SET_ALARM: 08:30 | medication"}
+{"input": "translate into bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "send mail to ananya@hotmail.com about meeting tomorrow", "output": "SEND_EMAIL: ananya@hotmail.com | meeting tomorrow"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "create file data.csv with content: Personal thoughts and ideas", "output": "CREATE_FILE: data.csv | Personal thoughts and ideas"}
+{"input": "delete notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "show contents of notes.txt", "output": "READ_FILE: notes.txt"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "how to go to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "navigate to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "wake me at 08:30", "output": "SET_ALARM: 08:30"}
+{"input": "write email to test@gmail.com", "output": "SEND_EMAIL: test@gmail.com"}
+{"input": "create file data.csv with content: This is a test file.", "output": "CREATE_FILE: data.csv | This is a test file."}
+{"input": "send sms to john", "output": "SEND_SMS: john "}
+{"input": "set alarm for 22:00 labeled morning meeting", "output": "SET_ALARM: 22:00 | morning meeting"}
+{"input": "look up stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "email ananya@hotmail.com about birthday party", "output": "SEND_EMAIL: ananya@hotmail.com | birthday party"}
+{"input": "send sms to ananya", "output": "SEND_SMS: ananya "}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "send mail to user@yahoo.com about apply for leave", "output": "SEND_EMAIL: user@yahoo.com | apply for leave"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "translate to english", "output": "TRANSLATE_TEXT: english"}
+{"input": "google python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "email ananya@hotmail.com about project update", "output": "SEND_EMAIL: ananya@hotmail.com | project update"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "read report.docx", "output": "READ_FILE: report.docx"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "terminate linkedin", "output": "CLOSE_APP: linkedin"}
+{"input": "read data.csv", "output": "READ_FILE: data.csv"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "text mom", "output": "SEND_SMS: mom "}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "how's weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "give summary of This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "new file notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "send mail to test@gmail.com about feedback request", "output": "SEND_EMAIL: test@gmail.com | feedback request"}
+{"input": "terminate chrome", "output": "CLOSE_APP: chrome"}
+{"input": "shorten This is a long article about AI.", "output": "SUMMARIZE_TEXT: This is a long article about AI."}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "what's happening in stock market", "output": "GET_NEWS: stock market"}
+{"input": "directions to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "countdown 1 hour", "output": "SET_TIMER: 1 hour"}
+{"input": "navigate to mall", "output": "GET_DIRECTIONS: mall"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "make a file named readme.md containing Meeting notes from today", "output": "CREATE_FILE: readme.md | Meeting notes from today"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "erase notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "set timer for 5 minutes", "output": "SET_TIMER: 5 minutes"}
+{"input": "message Amanda Baker", "output": "SEND_SMS: Amanda Baker "}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "wake me at 05:20 labeled study time", "output": "SET_ALARM: 05:20 | study time"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "where am i", "output": "GET_LOCATION"}
+{"input": "write email to test@gmail.com", "output": "SEND_EMAIL: test@gmail.com"}
+{"input": "weather in mumbai", "output": "GET_WEATHER: mumbai"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "write email to test@gmail.com about work from home", "output": "SEND_EMAIL: test@gmail.com | work from home"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "can you open whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "look up world cup news", "output": "SEARCH_INTERNET: world cup news"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "search for AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "can you open word", "output": "OPEN_APP: word"}
+{"input": "tell me time", "output": "GET_TIME"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "convert text to bengali", "output": "TRANSLATE_TEXT: bengali"}
+{"input": "hello", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "wake me at 18:45", "output": "SET_ALARM: 18:45"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "remove file readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "erase notes.txt", "output": "DELETE_FILE: notes.txt"}
+{"input": "set alarm for 18:45 labeled wake up", "output": "SET_ALARM: 18:45 | wake up"}
+{"input": "open file readme.md", "output": "READ_FILE: readme.md"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "please open youtube", "output": "OPEN_APP: youtube"}
+{"input": "search for AI news", "output": "SEARCH_INTERNET: AI news"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how's weather in delhi", "output": "GET_WEATHER: delhi"}
+{"input": "latest news about world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "send mail to priya@gmail.com about resignation letter", "output": "SEND_EMAIL: priya@gmail.com | resignation letter"}
+{"input": "write email to sourav@yahoo.com about apply for leave", "output": "SEND_EMAIL: sourav@yahoo.com | apply for leave"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "find AI news online", "output": "SEARCH_INTERNET: AI news"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "convert text to spanish", "output": "TRANSLATE_TEXT: spanish"}
+{"input": "how are you", "output": "NO_TOOL"}
+{"input": "how's weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "what's happening in sports news", "output": "GET_NEWS: sports news"}
+{"input": "how's weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "open youtube", "output": "OPEN_APP: youtube"}
+{"input": "open file readme.md", "output": "READ_FILE: readme.md"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "look up python tutorial", "output": "SEARCH_INTERNET: python tutorial"}
+{"input": "read report.docx", "output": "READ_FILE: report.docx"}
+{"input": "start word app", "output": "OPEN_APP: word"}
+{"input": "email sonusood@gmail.com about meeting tomorrow", "output": "SEND_EMAIL: sonusood@gmail.com | meeting tomorrow"}
+{"input": "how to go to restaurant", "output": "GET_DIRECTIONS: restaurant"}
+{"input": "navigate to hospital", "output": "GET_DIRECTIONS: hospital"}
+{"input": "text john", "output": "SEND_SMS: john "}
+{"input": "set alarm for 07:00 with label daily standup", "output": "SET_ALARM: 07:00 | daily standup"}
+{"input": "weather in new york", "output": "GET_WEATHER: new york"}
+{"input": "latest news about sports news", "output": "GET_NEWS: sports news"}
+{"input": "delete data.csv", "output": "DELETE_FILE: data.csv"}
+{"input": "temperature in london", "output": "GET_WEATHER: london"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "how's weather in london", "output": "GET_WEATHER: london"}
+{"input": "write a poem", "output": "NO_TOOL"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "summarize this Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "open file abc.txt", "output": "READ_FILE: abc.txt"}
+{"input": "tell me a joke", "output": "NO_TOOL"}
+{"input": "latest news about python tutorial", "output": "GET_NEWS: python tutorial"}
+{"input": "close youtube", "output": "CLOSE_APP: youtube"}
+{"input": "news on world cup news", "output": "GET_NEWS: world cup news"}
+{"input": "open whatsapp", "output": "OPEN_APP: whatsapp"}
+{"input": "current location", "output": "GET_LOCATION"}
+{"input": "set timer for 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "who are you", "output": "NO_TOOL"}
+{"input": "start timer 10 minutes", "output": "SET_TIMER: 10 minutes"}
+{"input": "text arjun", "output": "SEND_SMS: arjun "}
+{"input": "new file report.docx with content: TODO list for this week", "output": "CREATE_FILE: report.docx | TODO list for this week"}
+{"input": "current time", "output": "GET_TIME"}
+{"input": "my location", "output": "GET_LOCATION"}
+{"input": "what time is it", "output": "GET_TIME"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "launch calculator", "output": "OPEN_APP: calculator"}
+{"input": "show contents of data.csv", "output": "READ_FILE: data.csv"}
+{"input": "how to go to school", "output": "GET_DIRECTIONS: school"}
+{"input": "close whatsapp", "output": "CLOSE_APP: whatsapp"}
+{"input": "google stock market", "output": "SEARCH_INTERNET: stock market"}
+{"input": "erase readme.md", "output": "DELETE_FILE: readme.md"}
+{"input": "write email to sourav@yahoo.com about lunch invitation", "output": "SEND_EMAIL: sourav@yahoo.com | lunch invitation"}
+{"input": "shorten Explain quantum physics simply.", "output": "SUMMARIZE_TEXT: Explain quantum physics simply."}
+{"input": "create file notes.txt", "output": "CREATE_FILE: notes.txt"}
+{"input": "sing a song", "output": "NO_TOOL"}
+{"input": "latest news about AI news", "output": "GET_NEWS: AI news"}
+{"input": "close youtube", "output": "CLOSE_APP: youtube"}
+{"input": "email user@yahoo.com", "output": "SEND_EMAIL: user@yahoo.com"}
+{"input": "how are you", "output": "NO_TOOL"}
