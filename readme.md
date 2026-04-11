@@ -26,7 +26,6 @@ Instead of generating plain text, the model produces **actionable commands** tha
 | Set alarm for 8:30 workout                                        | `SET_ALARM: 08:30 \| workout`                   |
 | Open chrome                                                       | `OPEN_APP: chrome`                              |
 | Weather in Mumbai                                                 | `GET_WEATHER: mumbai`                           |
-| write email to ananya@hotmail.com about lunch invitation            | `SEND_EMAIL:  ananya@hotmail.com \| lunch invitation` |
 | Set timer for 10 minutes                                          | `SET_TIMER: 10 minutes`                         |
 | Hello                                                           | `NO_TOOL`                                       |
 
@@ -155,18 +154,6 @@ pip install -U transformers accelerate peft datasets torch
 
 Open `inference/fine_tune_inference.ipynb` and load the trained LoRA adapters.
 
-```python
-from transformers import AutoTokenizer, AutoModelForCausalLM
-from peft import PeftModel
-
-base_model_id = "Qwen/Qwen3-0.6B"
-lora_path = "/qwen3-tool"
-
-tokenizer = AutoTokenizer.from_pretrained(base_model_id, trust_remote_code=True)
-model = AutoModelForCausalLM.from_pretrained(base_model_id, dtype=torch.float16, device_map="auto")
-model = PeftModel.from_pretrained(model, lora_path)
-```
-
 ### Example Inference Results
 
 ```
@@ -234,15 +221,8 @@ Output: GET_TIME
 
 * 🤗 Hugging Face Model: [Sambit080/tool-calling-model](https://huggingface.co/Sambit080/tool-calling-model)
 * 🤗 Hugging Face Dataset: [Sambit080/tool_dataset_full](https://huggingface.co/datasets/Sambit080/tool_dataset_full)
-* 💻 GitHub Repo: *(this repo)*
-
 ---
 
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub!
-
----
 
 ## 👨‍💻 Author
 
